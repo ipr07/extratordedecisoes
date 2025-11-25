@@ -1,0 +1,206 @@
+19/10/2025, 18:27 about:blank
+
+E
+
+ao
+a
+
+a o
+PODER JUDICIÁRIO DO ESTADO DO RIO GRANDE DO NORTE
+32 Vara Cível da Comarca de Mossoró
+Alameda das Carnaubeiras, 355, Presidente Costa e Silva, MOSSORÓ - RN - CEP: 59625-410
+Contato: () - Email: MS3VCIVOTJRN.JUS.BR
+
+Processo nº 0805795-56.2025.8.20.5106
+
+PROCEDIMENTO COMUM CÍVEL (7)
+
+Demandante: JOAO VIEIRA NETO
+
+Advogado(s) do reclamante: THÉSIO SANTOS JERÔNIMO
+
+Demandado: ALL CARE ADMINISTRADORA DE BENEFICIOS SAO PAULO S.A. e outros
+
+DECISÃO
+
+Trata-se de PROCEDIMENTO COMUM CÍVEL (7) ajuizada por JOAO VIEIRA
+NETO em desfavor de ALL CARE ADMINISTRADORA DE BENEFICIOS SAO PAULO
+S.A. e outros, onde alegou possuir vínculo contratual com a ré, por meio do qual são por estas
+prestados os serviços médico-hospitalares objeto do plano de saúde.
+
+Disse que a ré cancelou unilateralmente o plano de saúde que tem o autor, sem qualquer
+notificação, arvorando-se a administradora corré na alegação de desatendimento da solicitação de
+envio de documentação para fins de atualização, o que, inclusive, chegou a ser feito pelo
+demandante, daí porque pugnou pela concessão de tutela antecipada para o fim de se
+restabelecido o plano nas mesmas condições originalmente pactuadas.
+
+É o relatório. Decido.
+
+about:blank 1/5
+
+19/10/2025, 18:27 about:blank
+
+O art. 300 do CPC elenca para os dois tipos de tutela de urgência, tanto a antecipada
+como a cautelar, os mesmos requisitos para a sua concessão liminar, a saber, a probabilidade do
+direito; o perigo de dano, aplicável às tutelas satisfativas; e o risco ao resultado útil do processo,
+traço típico das cautelares, traduzindo-se, pois, nos pressupostos já há muito propalados do
+"fumus boni iuris et periculum in mora".
+
+Especificamente para a tutela antecipada, o Código de Processo Civil, no 4 3º, do
+sobredito dispositivo, acresceu mais um pressuposto, qual seja, a inexistência de perigo de
+irreversibilidade dos efeitos da decisão.
+
+Feitas as devidas ressalvas, passo ao exame do pedido de tutela antecipada.
+
+O caso dos autos retrata hipótese de contrato coletivo, tal como se infere do ID
+146116298, para o qual é inaplicável o art. 13, II, da Lei nº 9.656/1998, por força mesmo do
+respectivo parágrafo único, de maneira que é permitida a resilição imotivada do contrato coletivo
+pela operadora.
+
+Sobre o tema, apesar da Resolução Normativa 557/2022, em seu art. 23, transferir os
+casos de rescisão e suspensão de cobertura para o que estiver contratualmente previsto, insta
+asseverar que, mesmo diante da mais remota e hipotética previsão contratual de dispensa da
+notificação, referida cláusula seria abusiva e atentatória à boa-fé objetiva, sendo, pois, nula de
+pleno direito, seja por ofensa ao art. 51, IV, do CDC, seja por transgressão aos arts. 422 e 473,
+ambos do Código Civil, na medida em que surpreenderia o usuário que não foi notificado do
+propósito resilitório, subtraindo-lhe a possibilidade de se preparar e buscar outros planos para
+fazer a migração.
+
+Exatamente porque a Resolução Normativa da ANS nº 438/2018 garante ao usuário do
+plano coletivo a portabilidade para outros planos, no prazo de sessenta dias a contar da sua
+ciência da extinção do vínculo contratual, senão vejamos:
+
+Art. 8º A portabilidade de carências poderá ser exercida em decorrência da
+extinção do vínculo de beneficiário e deverá ser requerida no prazo de 60
+(Sessenta) dias a contar da data da ciência pelo beneficiário da extinção do seu
+vínculo com a operadora, não se aplicando os requisitos de vinculo ativo, de
+prazo de permanência, e de compatibilidade por faixa de preço previstos,
+respectivamente, nos incisos |, Hl e V do caput do artigo 3º desta Resolução,
+nas seguintes hipóteses:
+
+Jesse aoter.
+,
+
+detendo de fefetetea
+
+1 - ;
+
+deseo te dede dedeffolodok.
+HT - ;
+
+IV - pelo beneficiário titular e seus dependentes, em caso de rescisão do
+contrato coletivo por parte da operadora ou da pessoa jurídica contratante.
+
+Ocorrendo a rescisão do contrato coletivo, o usuário dispõe do prazo de sessenta dias
+desde a sua ciência da extinção contratual para, ele próprio, protocolar pedido de portabilidade na
+about:blank 215
+
+19/10/2025, 18:27 about:blank
+
+forma dos arts. 16 e 17 da sobredita Resolução, direito este suprimido pela ré, na falta de
+notificação prévia.
+
+E ainda que não houvesse a referida diretriz normativa, a necessidade de notificação
+prévia, ou seja, de ser o contrato previamente denunciado ao contratante do plano para produzir a
+resilição unilateral tem expresso assento no art. 473 do Código Civil, norma cogente pela qual a
+resilição unilateral, nos casos em que a lei expressa ou implicitamente o permita, opera
+mediante denúncia notificada à outra parte.
+
+Não por outra razão que a jurisprudência do STJ é uníssona nesta mesma toada:
+
+AGRAVO INTERNO NOS EMBARGOS DE DECLARAÇÃO NO AGRAVO EM
+RECURSO ESPECIAL. PLANO DE SAÚDE COLETIVO. RESILIÇÃO
+UNILATERAL IMOTIVADA. POSSIBILIDADE. SÚMULA N. 83 DO STJ.
+AGRAVO DESPROVIDO. 1. É possível a resilição unilateral e imotivada de
+contrato coletivo de plano de saúde após o período de 12 meses e mediante
+prévia notificação da parte, pois o art. 13, parágrafo único, II, da Lei n.
+9.656/1998 aplica-se exclusivamente a contratos individuais ou familiares. 2.
+Agravo interno desprovido. (AgInt nos EDcl no AREsp n. 1.822.102/SP, relator
+Ministro João Otávio de Noronha, Quarta Turma, julgado em 26/8/2024, DJe de
+28/8/2024.) (grifos acrescidos).
+
+AGRAVO INTERNO NO AGRAVO INTERNO NO RECURSO ESPECIAL.
+RESILIÇÃO UNILATERAL DE PLANO DE SAÚDE COLETIVO. DENÚNCIA
+IMOTIVADA. POSSIBILIDADE. AUSÉNCIA DE NOTIFICAÇÃO DA PARTE
+SEGURADA. NÃO OCORRÊNCIA. REVISÃO. IMPOSSIBILIDADE. SÚMULA
+N. 7 DO STJ. TEMA N. 1.082 DO STJ. QUESTÃO NÃO APRECIADA PELO
+TRIBUNAL A QUO. AGRAVO INTERNO PARCIALMENTE PROVIDO. 1. Os
+planos de saúde coletivos podem ser rescindidos de forma imotivada, após 12
+meses de vigência, mediante a prévia notificação do segurado com antecedência
+de 60 dias. 2. Tendo o tribunal de origem verificado, por meio da análise do
+acervo probatório dos autos, a ausência de notificação da parte segurada antes
+da denúncia do contrato, revisar referida conclusão encontra óbice na Sumula
+n. 7 do STJ. 3. Agravo interno parcialmente provido. (AgInt no Aglnt no REsp
+n. 1.782.850/SP, relator Ministro João Otávio de Noronha, Quarta Turma,
+Julgado em 19/8/2024, DJe de 22/8/2024.)
+
+No particular, estando o contrato vigorante há mais de ano e diante da narrativa autoral
+de não ter havido a sobredita notificação prévia, do demandante não se pode exigir prova de fato
+negativo, donde aí reside a probabilidade do direito alegado, independentemente do alegado
+motivo de desatendimento de envio de documentação para fins de atualização cadastral.
+
+Ademais, a parte autora não pode aguardar nem mesmo o contraditório processual,
+momento em que a ocorrência ou não de notificação haverá de ser esclarecida, dada à imperiosa
+necessidade de ser mantida a prestação de serviços de saúde, essenciais a qualquer pessoa,
+configurando-se aí o "periculum in mora".
+
+about:blank 3/5
+
+19/10/2025, 18:27 about:blank
+Posto isto, DEFIRO o pedido de tutela antecipada para determinar o imediato
+restabelecimento do plano de saúde nas mesmas condições originalmente pactuadas, sob pena de
+bloqueio sobre as suas aplicações financeiras da ordem de R$ 10.000,00, como medida
+coercitiva, forte no art. 139, IV, do CPC.
+
+INVERTO, desde logo, o ônus da prova, com esteio no art. 6º, VIII, do CDC, para
+que a ré, por ocasião de sua contestação, junte eventual notificação resilitória, sob pena de
+presunção de veracidade da narrativa fática contida na inicial.
+
+CITE-SE a parte demandada, com as cautelas legais, devendo ser cientificada que o
+prazo de defesa possui como termo a quo a data da juntada da sua citação, não impedindo,
+porém, que possa, juntamente com a defesa, apresentar proposta de acordo a ser submetida à
+parte adversa.
+
+Em homenagem ao Princípio da duração razoável do processo, com assento normativo no
+art. 5º, inciso LXXVIII, da Constituição Federal, e no art. 4º do Código de Processo Civil, aliado
+à significativa quantidade de processos aguardando a realização da audiência conciliatória inicial
+e o baixo índice de acordos, dispenso a realização do ato conciliatório.
+
+Noutra quadra, considerando que a Resolução nº 345/2020 do CNJ permite ao
+magistrado, a qualquer tempo, instar as partes acerca do interesse em adotar ao programa “Juízo
+100% digital”, uma vez que mais célere e econômico, e sendo tal escolha facultativa,
+CONCEDO o prazo de 05 (cinco) dias, a fim de que a parte demandante informe se tem interesse
+na adoção do Juízo 100% digital, devendo, na hipótese positiva, fornecer, desde logo, endereço
+eletrônico e linha telefônica móvel de celular, de modo a facilitar as comunicações no feito,
+conforme art. 3º da Resolução nº 22/2021.
+
+Do mesmo modo, deverá constar, na expedição do mandado de citação, direcionado à
+parte ré, a oportunidade de manifestar-se, em igual prazo, pela aceitação ou não do Juízo 100%
+digital.
+
+Com adoção ao programa, os atos deverão ocorrer, preferencialmente, por meio
+eletrônico, em particular as audiências que porventura venham a ocorrer no curso da lide,
+dispensando-se, nessa hipótese, notificação à Corregedoria Geral de Justiça acerca da pauta, nos
+moldes da Resolução 28/2022, de 20 abril de 2022.
+
+Ainda, deverá o processo ser identificado com a etiqueta “juízo 100% digital”, enquanto
+não existente outro mecanismo de identificação no PJE, até que haja revogação por pedido de
+qualquer das partes ou de ofício pelo juizo.
+
+P. I. Cumpra-se.
+
+Mossoró/RN, data registrada no sistema.
+
+about:blank 4/5
+
+19/10/2025, 18:27
+
+about:blank
+
+about:blank
+
+FLAVIO CESAR BARBALHO DE MELLO
+
+Juiz de Direito
+
+5/5
